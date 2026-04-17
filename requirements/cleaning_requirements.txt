@@ -1,0 +1,4 @@
+polars>=1.0.0
+pyarrow>=14.0.0
+tqdm>=4.66.0
+pycountry>=23.0.0

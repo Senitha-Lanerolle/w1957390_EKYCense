@@ -5,6 +5,7 @@ __pycache__/
 .pytest_cache/
 .mypy_cache/
 .ruff_cache/
+*.egg-info/
 
 # Node
 node_modules/
@@ -14,15 +15,29 @@ dist/
 
 # OS
 .DS_Store
+Thumbs.db
 
 # Data & artifacts (NEVER COMMIT)
 data/
 models/
+artifacts/
 *.parquet
 *.csv
 *.nt
 *.jar
 
+# Caches
+.hf_cache/
+
 # Secrets
 .env
 .env.*
+!.env.example
+
+# Logs
+logs/
+
+# Checkpoints
+checkpoints/
+.qdrant_storage/
+qdrant_db/

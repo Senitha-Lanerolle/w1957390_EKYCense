@@ -1,0 +1,7 @@
+GATES:
+  HARD_FAIL:
+    id_overlap_between_splits: true
+    invalid_dtypes: true
+    missing_required_columns: true
+  WARN:
+    row_count_drift_percent: 5.0
